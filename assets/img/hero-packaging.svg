@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8F5E9" />
+      <stop offset="100%" stop-color="#E3F2FD" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" rx="32" />
+  <g fill="#1A237E" opacity="0.15">
+    <circle cx="650" cy="120" r="80" />
+    <circle cx="160" cy="480" r="100" />
+  </g>
+  <g stroke="#00793B" stroke-width="12" fill="none" stroke-linecap="round">
+    <path d="M240 420 L240 260 L320 220 L400 260 L480 220 L560 260 L560 420" />
+    <path d="M260 320 L340 280 L420 320 L500 280" />
+  </g>
+  <g fill="#1A237E">
+    <rect x="260" y="360" width="60" height="60" rx="12" />
+    <rect x="340" y="340" width="60" height="80" rx="12" />
+    <rect x="420" y="360" width="60" height="60" rx="12" />
+    <rect x="500" y="340" width="60" height="80" rx="12" />
+  </g>
+  <g fill="#00793B">
+    <circle cx="320" cy="190" r="30" />
+    <circle cx="400" cy="210" r="36" />
+    <circle cx="480" cy="190" r="30" />
+  </g>
+  <text x="400" y="520" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="#1A237E" font-weight="bold">Safety &amp; Clean Packaging</text>
+</svg>

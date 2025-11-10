@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8E6C9" />
+      <stop offset="100%" stop-color="#BBDEFB" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="24" fill="url(#grad)" />
+  <g fill="#1A237E" opacity="0.3">
+    <circle cx="320" cy="80" r="60" />
+    <circle cx="90" cy="240" r="70" />
+  </g>
+  <g stroke="#00793B" stroke-width="8" fill="none" stroke-linejoin="round">
+    <path d="M120 220 L120 140 L200 110 L280 140 L280 220 Z" />
+    <path d="M140 170 L200 150 L260 170" />
+  </g>
+  <text x="200" y="260" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#1A237E" font-weight="bold">AIPS Product</text>
+</svg>
